@@ -61,6 +61,7 @@
 - [Angular CDK](https://github.com/angular/components/tree/main/src/cdk) – Component Dev Kit for accessibility & utilities.
 - [Compodoc](https://github.com/compodoc/compodoc) – Documentation generator for Angular apps.
 - [Storybook for Angular](https://github.com/storybookjs/storybook) – UI component development environment.
+- [FeastDocs](https://github.com/Mindfeast/feastdocs) - Docusaurus-style documentation framework built on Angular, with live Angular components inside Markdown. - [FeastDocsDemo](https://feastdocs.feast-labs.com/)
 
 ## Testing
 
